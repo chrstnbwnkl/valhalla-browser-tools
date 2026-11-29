@@ -1,12 +1,12 @@
 {
-  "id": "Motorcycle.top_speed",
-  "name": "top_speed",
-  "scope": "costing option · motorcycle",
-  "type": "integer",
-  "default": 140,
-  "minimum": 10,
-  "maximum": 252,
-  "description": "Top speed the vehicle can go in km/h. Also used to avoid roads with higher speeds than this value. `top_speed` must be between 10 and 252 km/h. The default value is 140 km/h for motorcycle.",
+  "id": "Base.country_crossing_cost",
+  "name": "country_crossing_cost",
+  "scope": "costing option · all costings",
+  "type": "number",
+  "default": 600,
+  "minimum": 0,
+  "maximum": 43200,
+  "description": "A cost applied when encountering an international border. This cost is added to the estimated and elapsed times.",
   "badge": null,
   "notes": []
 }
