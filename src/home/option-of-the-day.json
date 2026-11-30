@@ -1,12 +1,10 @@
 {
-  "id": "Base.country_crossing_cost",
-  "name": "country_crossing_cost",
-  "scope": "costing option · all costings",
-  "type": "number",
-  "default": 600,
-  "minimum": 0,
-  "maximum": 43200,
-  "description": "A cost applied when encountering an international border. This cost is added to the estimated and elapsed times.",
+  "id": "Request.verbose./locate",
+  "name": "verbose",
+  "scope": "request option · /locate",
+  "type": "boolean",
+  "default": false,
+  "description": "Return dense edge and node attribution. When false, only the closest point, way ID, and side of street are returned.",
   "badge": null,
   "notes": []
 }
