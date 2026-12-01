@@ -1,10 +1,11 @@
 {
-  "id": "Request.verbose./locate",
-  "name": "verbose",
-  "scope": "request option · /locate",
-  "type": "boolean",
-  "default": false,
-  "description": "Return dense edge and node attribution. When false, only the closest point, way ID, and side of street are returned.",
+  "id": "Base.private_access_penalty",
+  "name": "private_access_penalty",
+  "scope": "costing option · all costings",
+  "type": "number",
+  "minimum": 0,
+  "maximum": 43200,
+  "description": "A penalty applied when a [gate](https://wiki.openstreetmap.org/wiki/Tag:barrier%3Dgate) or [bollard](https://wiki.openstreetmap.org/wiki/Tag:barrier%3Dbollard) with `access=private` is encountered. Default is 600 for pedestrian, 450 otherwise.",
   "badge": null,
   "notes": []
 }
