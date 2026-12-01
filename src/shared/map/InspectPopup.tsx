@@ -23,7 +23,7 @@ export function InspectPopup({
       <pre
         role="dialog"
         aria-label={title}
-        className="code m-0 max-h-80 max-w-[360px] overflow-auto p-3 pr-8 whitespace-pre-wrap wrap-anywhere"
+        className="code m-0 max-h-80 max-w-[min(360px,calc(100vw-48px))] overflow-auto p-3 pr-8 whitespace-pre-wrap wrap-anywhere"
       >
         <WayLinks text={`${title}\n${body}`} />
       </pre>

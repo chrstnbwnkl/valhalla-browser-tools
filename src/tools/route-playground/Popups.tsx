@@ -72,7 +72,7 @@ export function WaypointPopup({
       <div
         role="dialog"
         aria-label={`Waypoint ${index + 1} options`}
-        className="caption max-h-[60vh] w-[360px] overflow-y-auto"
+        className="caption max-h-[60vh] w-[min(360px,calc(100vw-48px))] overflow-y-auto"
       >
         <div className="label px-3 pt-2 pr-8">Waypoint {index + 1}</div>
         <OptionFields

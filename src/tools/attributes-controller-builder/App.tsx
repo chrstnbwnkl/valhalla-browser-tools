@@ -23,7 +23,8 @@ function parseStored(raw: unknown): Stored {
   };
 }
 
-const HEADER = "flex items-center gap-3 border-b border-line px-4 py-3";
+const HEADER =
+  "flex flex-wrap items-center gap-x-3 gap-y-2 border-b border-line px-4 py-3";
 
 export function App() {
   const [stored, setStored] = useStoredState(STORAGE_KEY, parseStored);
@@ -60,9 +61,9 @@ export function App() {
   };
 
   return (
-    <div className="mx-auto flex h-screen max-w-[1120px] flex-col gap-4 p-4">
-      <div className="grid min-h-0 flex-1 grid-cols-2 gap-4">
-        <Card className="flex min-h-0 flex-col overflow-hidden p-0">
+    <div className="mx-auto flex max-w-[1120px] flex-col gap-4 p-3 md:h-dvh md:p-4">
+      <div className="grid grid-cols-1 gap-4 md:min-h-0 md:flex-1 md:grid-cols-2">
+        <Card className="flex h-[70dvh] min-h-0 flex-col overflow-hidden p-0 md:h-auto">
           <header className={HEADER}>
             <b className="label flex-none">Available</b>
             <Input
@@ -102,7 +103,7 @@ export function App() {
             }
           />
         </Card>
-        <Card className="flex min-h-0 flex-col overflow-hidden p-0">
+        <Card className="flex h-[70dvh] min-h-0 flex-col overflow-hidden p-0 md:h-auto">
           <header className={HEADER}>
             <b className="label flex-none">Selected</b>
             <small className="caption text-ink-muted">

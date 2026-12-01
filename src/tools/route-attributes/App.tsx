@@ -232,8 +232,8 @@ export function App() {
   const shownStatus = status();
 
   return (
-    <div className="flex h-screen">
-      <aside className="caption flex w-[420px] flex-none flex-col border-r border-line bg-surface">
+    <div className="flex flex-col-reverse md:h-dvh md:flex-row">
+      <aside className="caption flex w-full flex-none flex-col border-t border-line bg-surface md:w-[420px] md:border-t-0 md:border-r">
         <ServerPicker
           servers={servers}
           onError={setError}
@@ -299,7 +299,7 @@ export function App() {
           </p>
         )}
 
-        <div className="mt-3 min-h-0 flex-1 overflow-y-auto border-t border-line">
+        <div className="mt-3 border-t border-line md:min-h-0 md:flex-1 md:overflow-y-auto">
           {routes.length > 1 && (
             <Select
               aria-label="Route"
@@ -406,7 +406,7 @@ export function App() {
       </aside>
 
       <MapView
-        className="flex-1"
+        className="h-[60dvh] flex-none md:h-auto md:flex-1"
         options={{ center: [10, 50], zoom: 3, dragRotate: false }}
       >
         <Controls />

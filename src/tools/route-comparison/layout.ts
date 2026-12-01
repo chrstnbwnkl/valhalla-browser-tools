@@ -37,12 +37,16 @@ export function withoutPane(layout: Layout, pane: number): Layout | null {
 /** Where each pane goes, in fractions of the screen. */
 export type Rect = { x: number; y: number; width: number; height: number };
 
-export function rects(layout: Layout | null): Map<number, Rect> {
+/** Rows become columns and back: on a tall screen panes stack first, rather than squeeze side by side. */
+export function rects(
+  layout: Layout | null,
+  transposed = false,
+): Map<number, Rect> {
   const all = new Map<number, Rect>();
   const place = (node: Layout, rect: Rect) => {
     if ("pane" in node) return void all.set(node.pane, rect);
     const { x, y, width, height } = rect;
-    if (node.split === "row") {
+    if ((node.split === "row") !== transposed) {
       place(node.first, { x, y, width: width / 2, height });
       place(node.second, { x: x + width / 2, y, width: width / 2, height });
     } else {

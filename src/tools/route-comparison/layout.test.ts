@@ -52,4 +52,17 @@ describe("layout", () => {
     });
     expect(rects(null).size).toBe(0);
   });
+
+  it("stacks first instead, transposed for a tall screen", () => {
+    const layout: Layout = {
+      split: "row",
+      first: { pane: 1 },
+      second: { split: "column", first: { pane: 2 }, second: { pane: 3 } },
+    };
+    expect(Object.fromEntries(rects(layout, true))).toEqual({
+      1: { x: 0, y: 0, width: 1, height: 0.5 },
+      2: { x: 0, y: 0.5, width: 0.5, height: 0.5 },
+      3: { x: 0.5, y: 0.5, width: 0.5, height: 0.5 },
+    });
+  });
 });

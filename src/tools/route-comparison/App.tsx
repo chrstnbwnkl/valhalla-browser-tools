@@ -1,5 +1,6 @@
 import { useEffect, useEffectEvent, useState } from "react";
 import { BasemapToggle, useColourBasemap } from "../../shared/map/basemap";
+import { useMediaQuery } from "../../shared/hooks/useMediaQuery";
 import { createMapSync } from "../../shared/map/sync";
 import { AddDialog } from "./AddDialog";
 import { rects, withPane, withoutPane, type Layout } from "./layout";
@@ -27,7 +28,8 @@ export function App() {
   const [sources] = useState(() => sourcesFrom(location.search));
   const [loading, setLoading] = useState(sources.length > 0);
   const [errors, setErrors] = useState<string[]>([]);
-  const placed = rects(layout);
+  const portrait = useMediaQuery("(orientation: portrait)");
+  const placed = rects(layout, portrait);
   const everything = panes.flatMap(
     ({ response }) => response.routes[0]!.coords,
   );
@@ -115,7 +117,7 @@ export function App() {
   }
 
   return (
-    <div className="relative h-screen overflow-hidden bg-surface-sunken">
+    <div className="relative h-dvh overflow-hidden bg-surface-sunken">
       {/* side by side rather than nested, so a map stays put when the layout changes */}
       {panes.map(({ id, name, response }) => {
         const rect = placed.get(id)!;

@@ -27,7 +27,7 @@ export function OptionOfTheDay({ option }: { option: Option }) {
   return (
     <section
       aria-labelledby="option-of-the-day"
-      className="mt-12 grid gap-3 rounded-lg border border-line bg-surface-raised p-6"
+      className="mt-12 grid gap-3 rounded-lg border border-line bg-surface-raised p-4 sm:p-6"
     >
       <h2 id="option-of-the-day" className="heading m-0 mb-1">
         Option of the Day

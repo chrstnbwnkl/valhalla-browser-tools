@@ -134,16 +134,16 @@ export function Profile({
       <svg
         width={width}
         height={HEIGHT}
-        className="block"
+        className="block touch-pan-y"
         role="img"
         aria-label={`Elevation profile from ${label}`}
-        onMouseMove={(e) => {
+        onPointerMove={(e) => {
           const rect = e.currentTarget.getBoundingClientRect();
           const px = e.clientX - rect.left - PAD.left;
           if (px < 0 || px > plotW) return onHover(null);
           onHover((px / plotW) * total);
         }}
-        onMouseLeave={() => onHover(null)}
+        onPointerLeave={() => onHover(null)}
       >
         {yTicks.map((tick) => (
           <g key={tick}>

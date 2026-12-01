@@ -65,7 +65,7 @@ export function App() {
   const [draft, setDraft] = useStoredState(DRAFT_KEY, parseDraft);
   if (!draft)
     return (
-      <div className="grid h-screen place-items-center p-6 text-center">
+      <div className="grid h-dvh place-items-center p-6 text-center">
         <div>
           <h1 className="heading m-0">Fitfile editor</h1>
           <p className="m-0 mt-2 text-ink-muted">
@@ -253,8 +253,8 @@ function Editor({
   const shownError = elevation.error;
 
   return (
-    <div className="flex h-screen">
-      <aside className="caption flex w-[440px] flex-none flex-col overflow-y-auto border-r border-line bg-surface">
+    <div className="flex flex-col-reverse md:h-dvh md:flex-row">
+      <aside className="caption flex w-full flex-none flex-col border-t border-line bg-surface md:w-[440px] md:overflow-y-auto md:border-t-0 md:border-r">
         <div className="grid gap-2 p-3">
           <h1 className="subheading m-0">Fitfile editor</h1>
           <label className="grid gap-1">
@@ -481,7 +481,7 @@ function Editor({
         </details>
       </aside>
 
-      <div className="flex min-w-0 flex-1 flex-col">
+      <div className="flex h-[70dvh] min-w-0 flex-none flex-col md:h-auto md:flex-1">
         <MapView
           className="min-h-0 flex-1"
           options={{ center: [10, 50], zoom: 3, dragRotate: false }}

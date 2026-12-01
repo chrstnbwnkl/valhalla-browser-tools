@@ -42,8 +42,10 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 export function App({ option }: { option: Option }) {
   return (
-    <main className="mx-auto max-w-[720px] px-6 py-12">
-      <h1 className="display m-0">Valhalla Browser Tools</h1>
+    <main className="mx-auto max-w-[720px] px-4 py-8 sm:px-6 sm:py-12">
+      <h1 className="display m-0 max-sm:text-[32px]/[38px]">
+        Valhalla Browser Tools
+      </h1>
       <p className="lead m-0 mt-2 text-ink-muted">
         Small browser-only tools for the power user.
       </p>
