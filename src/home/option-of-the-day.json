@@ -1,11 +1,12 @@
 {
-  "id": "Base.private_access_penalty",
-  "name": "private_access_penalty",
-  "scope": "costing option · all costings",
+  "id": "Transit.use_transfers",
+  "name": "use_transfers",
+  "scope": "costing option · multimodal, transit",
   "type": "number",
+  "default": 0.3,
   "minimum": 0,
-  "maximum": 43200,
-  "description": "A penalty applied when a [gate](https://wiki.openstreetmap.org/wiki/Tag:barrier%3Dgate) or [bollard](https://wiki.openstreetmap.org/wiki/Tag:barrier%3Dbollard) with `access=private` is encountered. Default is 600 for pedestrian, 450 otherwise.",
+  "maximum": 1,
+  "description": "User's desire to favor transfers. Range of values from 0 (try to avoid transfers) to 1 (totally comfortable with transfers).",
   "badge": null,
   "notes": []
 }
