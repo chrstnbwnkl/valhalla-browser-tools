@@ -1,12 +1,15 @@
 {
-  "id": "Transit.use_transfers",
-  "name": "use_transfers",
-  "scope": "costing option · multimodal, transit",
-  "type": "number",
-  "default": 0.3,
-  "minimum": 0,
-  "maximum": 1,
-  "description": "User's desire to favor transfers. Range of values from 0 (try to avoid transfers) to 1 (totally comfortable with transfers).",
+  "id": "Request.units",
+  "name": "units",
+  "scope": "request option · all endpoints but /height",
+  "type": "string",
+  "default": "km",
+  "enum": [
+    "km",
+    "miles",
+    "mi"
+  ],
+  "description": "",
   "badge": null,
   "notes": []
 }
