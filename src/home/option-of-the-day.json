@@ -1,11 +1,20 @@
 {
-  "id": "Location.minimum_reachability",
-  "name": "minimum_reachability",
+  "id": "Location.street_side_cutoff",
+  "name": "street_side_cutoff",
   "scope": "location option",
-  "type": "integer",
-  "default": 50,
-  "minimum": 0,
-  "description": "Minimum number of reachable edges for a snap candidate. The default and max values are service configuration dependent (50 and 100 by default, respectively).",
+  "type": "string",
+  "default": "service_other",
+  "enum": [
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "unclassified",
+    "residential",
+    "service_other"
+  ],
+  "description": "Ignore side preference for roads above this class.",
   "badge": null,
   "notes": []
 }
