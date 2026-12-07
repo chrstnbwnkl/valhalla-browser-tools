@@ -1,20 +1,9 @@
 {
-  "id": "Location.street_side_cutoff",
-  "name": "street_side_cutoff",
-  "scope": "location option",
-  "type": "string",
-  "default": "service_other",
-  "enum": [
-    "motorway",
-    "trunk",
-    "primary",
-    "secondary",
-    "tertiary",
-    "unclassified",
-    "residential",
-    "service_other"
-  ],
-  "description": "Ignore side preference for roads above this class.",
+  "id": "Request.date_time",
+  "name": "date_time",
+  "scope": "request option · all endpoints but /height",
+  "type": "object",
+  "description": "",
   "badge": null,
   "notes": []
 }
