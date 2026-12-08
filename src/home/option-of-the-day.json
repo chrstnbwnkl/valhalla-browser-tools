@@ -1,9 +1,10 @@
 {
-  "id": "Request.date_time",
-  "name": "date_time",
-  "scope": "request option · all endpoints but /height",
-  "type": "object",
-  "description": "",
+  "id": "Request.verbose./sources_to_targets",
+  "name": "verbose",
+  "scope": "request option · /sources_to_targets",
+  "type": "boolean",
+  "default": true,
+  "description": "Include detailed per-cell metadata in the response.",
   "badge": null,
   "notes": []
 }
