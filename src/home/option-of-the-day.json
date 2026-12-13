@@ -1,16 +1,10 @@
 {
-  "id": "Request.shape_format",
-  "name": "shape_format",
-  "scope": "request option · all endpoints but /isochrone, /locate, /expansion",
-  "type": "string",
-  "default": "polyline6",
-  "enum": [
-    "polyline6",
-    "polyline5",
-    "geojson",
-    "no_shape"
-  ],
-  "description": "Not all formats are supported by all endpoints, e.g. `no_shape` is not valid for isochrone.",
+  "id": "Request.resample_distance",
+  "name": "resample_distance",
+  "scope": "request option · /height",
+  "type": "number",
+  "minimum": 0,
+  "description": "Resample the shape at this interval in meters before querying elevation.",
   "badge": null,
   "notes": []
 }
