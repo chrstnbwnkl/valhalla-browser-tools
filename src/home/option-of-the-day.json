@@ -1,10 +1,10 @@
 {
-  "id": "Request.resample_distance",
-  "name": "resample_distance",
+  "id": "Request.range",
+  "name": "range",
   "scope": "request option · /height",
-  "type": "number",
-  "minimum": 0,
-  "description": "Resample the shape at this interval in meters before querying elevation.",
+  "type": "boolean",
+  "default": false,
+  "description": "Return cumulative distance alongside elevation values.",
   "badge": null,
   "notes": []
 }
