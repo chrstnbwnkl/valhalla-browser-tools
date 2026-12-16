@@ -1,10 +1,11 @@
 {
-  "id": "Request.range",
-  "name": "range",
-  "scope": "request option · /height",
-  "type": "boolean",
-  "default": false,
-  "description": "Return cumulative distance alongside elevation values.",
+  "id": "Location.minimum_reachability",
+  "name": "minimum_reachability",
+  "scope": "location option",
+  "type": "integer",
+  "default": 50,
+  "minimum": 0,
+  "description": "Minimum number of reachable edges for a snap candidate. The default and max values are service configuration dependent (50 and 100 by default, respectively).",
   "badge": null,
   "notes": []
 }
