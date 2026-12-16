@@ -1,11 +1,12 @@
 {
-  "id": "Location.minimum_reachability",
-  "name": "minimum_reachability",
-  "scope": "location option",
+  "id": "MotorScooter.top_speed",
+  "name": "top_speed",
+  "scope": "costing option · motor_scooter",
   "type": "integer",
-  "default": 50,
-  "minimum": 0,
-  "description": "Minimum number of reachable edges for a snap candidate. The default and max values are service configuration dependent (50 and 100 by default, respectively).",
+  "default": 45,
+  "minimum": 20,
+  "maximum": 252,
+  "description": "Top speed the vehicle can go in km/h. Also used to avoid roads with higher speeds than this value. `top_speed` must be between 10 and 252 km/h. The default value is 45 km/h for motor_scooter.",
   "badge": null,
   "notes": []
 }
