@@ -1,12 +1,20 @@
 {
-  "id": "MotorScooter.top_speed",
-  "name": "top_speed",
-  "scope": "costing option · motor_scooter",
-  "type": "integer",
-  "default": 45,
-  "minimum": 20,
-  "maximum": 252,
-  "description": "Top speed the vehicle can go in km/h. Also used to avoid roads with higher speeds than this value. `top_speed` must be between 10 and 252 km/h. The default value is 45 km/h for motor_scooter.",
+  "id": "Location.street_side_cutoff",
+  "name": "street_side_cutoff",
+  "scope": "location option",
+  "type": "string",
+  "default": "service_other",
+  "enum": [
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "unclassified",
+    "residential",
+    "service_other"
+  ],
+  "description": "Ignore side preference for roads above this class.",
   "badge": null,
   "notes": []
 }
