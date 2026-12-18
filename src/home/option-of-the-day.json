@@ -1,20 +1,11 @@
 {
-  "id": "Location.street_side_cutoff",
-  "name": "street_side_cutoff",
-  "scope": "location option",
-  "type": "string",
-  "default": "service_other",
-  "enum": [
-    "motorway",
-    "trunk",
-    "primary",
-    "secondary",
-    "tertiary",
-    "unclassified",
-    "residential",
-    "service_other"
-  ],
-  "description": "Ignore side preference for roads above this class.",
+  "id": "Pedestrian.multimodal_start_end_max_distance",
+  "name": "multimodal_start_end_max_distance",
+  "scope": "costing option · pedestrian, bikeshare",
+  "type": "integer",
+  "default": 2415,
+  "minimum": 0,
+  "description": "(**Note**: renamed from `transit_start_end_max_distance`) A pedestrian option that can be added to the request to extend the defaults (2145 meters or approximately 1.5 miles). This is the maximum walking distance at the beginning or end of a route.",
   "badge": null,
   "notes": []
 }
