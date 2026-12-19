@@ -1,11 +1,10 @@
 {
-  "id": "Pedestrian.multimodal_start_end_max_distance",
-  "name": "multimodal_start_end_max_distance",
-  "scope": "costing option · pedestrian, bikeshare",
-  "type": "integer",
-  "default": 2415,
-  "minimum": 0,
-  "description": "(**Note**: renamed from `transit_start_end_max_distance`) A pedestrian option that can be added to the request to extend the defaults (2145 meters or approximately 1.5 miles). This is the maximum walking distance at the beginning or end of a route.",
+  "id": "Base.ignore_closures",
+  "name": "ignore_closures",
+  "scope": "costing option · all costings",
+  "type": "boolean",
+  "default": false,
+  "description": "If set to `true`, ignores all closures, marked due to live traffic closures, during routing. **Note:** This option cannot be set if `location.search_filter.exclude_closures` is also specified in the request and will return an error if it is.",
   "badge": null,
   "notes": []
 }
