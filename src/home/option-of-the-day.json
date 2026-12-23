@@ -1,10 +1,9 @@
 {
-  "id": "Truck.height",
-  "name": "height",
-  "scope": "costing option · truck",
+  "id": "Location.search_filter.level",
+  "name": "search_filter.level",
+  "scope": "location option",
   "type": "number",
-  "default": 4.11,
-  "description": "Vehicle height in meters for access restriction matching.",
+  "description": "If specified, will only consider edges that are on or traverse the passed floor level. Useful for indoor routing. It will set `search_cutoff` to a default value of 300 meters if no cutoff value is passed. Additionally, if a `search_cutoff` is passed, it will be clamped to 1000 meters.",
   "badge": null,
   "notes": []
 }
