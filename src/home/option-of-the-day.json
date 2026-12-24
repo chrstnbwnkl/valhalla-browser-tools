@@ -1,9 +1,11 @@
 {
-  "id": "Location.search_filter.level",
-  "name": "search_filter.level",
-  "scope": "location option",
+  "id": "Request.elevation_interval./route+/optimized_route",
+  "name": "elevation_interval",
+  "scope": "request option · /route, /optimized_route",
   "type": "number",
-  "description": "If specified, will only consider edges that are on or traverse the passed floor level. Useful for indoor routing. It will set `search_cutoff` to a default value of 300 meters if no cutoff value is passed. Additionally, if a `search_cutoff` is passed, it will be clamped to 1000 meters.",
+  "default": 0,
+  "minimum": 0,
+  "description": "Elevation sample interval in meters along the path. 0 = no elevation.",
   "badge": null,
   "notes": []
 }
