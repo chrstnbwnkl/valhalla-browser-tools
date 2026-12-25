@@ -1,11 +1,11 @@
 {
-  "id": "Request.elevation_interval./route+/optimized_route",
-  "name": "elevation_interval",
-  "scope": "request option · /route, /optimized_route",
-  "type": "number",
-  "default": 0,
+  "id": "Pedestrian.transit_transfer_max_distance",
+  "name": "transit_transfer_max_distance",
+  "scope": "costing option · pedestrian, bikeshare",
+  "type": "integer",
+  "default": 805,
   "minimum": 0,
-  "description": "Elevation sample interval in meters along the path. 0 = no elevation.",
+  "description": "A pedestrian option that can be added to the request to extend the defaults (800 meters or 0.5 miles). This is the maximum walking distance between transfers.",
   "badge": null,
   "notes": []
 }
