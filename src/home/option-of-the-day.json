@@ -1,11 +1,20 @@
 {
-  "id": "Pedestrian.transit_transfer_max_distance",
-  "name": "transit_transfer_max_distance",
-  "scope": "costing option · pedestrian, bikeshare",
-  "type": "integer",
-  "default": 805,
-  "minimum": 0,
-  "description": "A pedestrian option that can be added to the request to extend the defaults (800 meters or 0.5 miles). This is the maximum walking distance between transfers.",
+  "id": "Location.search_filter.max_road_class",
+  "name": "search_filter.max_road_class",
+  "scope": "location option",
+  "type": "string",
+  "default": "motorway",
+  "enum": [
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "unclassified",
+    "residential",
+    "service_other"
+  ],
+  "description": "Highest road class allowed.",
   "badge": null,
   "notes": []
 }
