@@ -1,20 +1,12 @@
 {
-  "id": "Location.search_filter.max_road_class",
-  "name": "search_filter.max_road_class",
-  "scope": "location option",
-  "type": "string",
-  "default": "motorway",
-  "enum": [
-    "motorway",
-    "trunk",
-    "primary",
-    "secondary",
-    "tertiary",
-    "unclassified",
-    "residential",
-    "service_other"
-  ],
-  "description": "Highest road class allowed.",
+  "id": "Truck.use_truck_route",
+  "name": "use_truck_route",
+  "scope": "costing option · truck",
+  "type": "number",
+  "default": 0,
+  "minimum": 0,
+  "maximum": 1,
+  "description": "This value is a range of values from 0 to 1, where 0 indicates a light preference for streets marked as truck routes, and 1 indicates that streets not marked as truck routes should be avoided. This information is derived from the `hgv=designated` tag. Note that even with values near 1, there is no guarantee the returned route will include streets marked as truck routes.",
   "badge": null,
   "notes": []
 }
