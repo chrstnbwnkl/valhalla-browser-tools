@@ -1,15 +1,20 @@
 {
-  "id": "Request.shape_match",
-  "name": "shape_match",
-  "scope": "request option · /trace_route, /trace_attributes",
+  "id": "Location.search_filter.min_road_class",
+  "name": "search_filter.min_road_class",
+  "scope": "location option",
   "type": "string",
-  "default": "walk_or_snap",
+  "default": "service_other",
   "enum": [
-    "map_snap",
-    "edge_walk",
-    "walk_or_snap"
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "unclassified",
+    "residential",
+    "service_other"
   ],
-  "description": "",
+  "description": "Lowest road class allowed.",
   "badge": null,
   "notes": []
 }
