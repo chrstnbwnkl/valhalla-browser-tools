@@ -1,17 +1,10 @@
 {
-  "id": "Bicycle.bicycle_type",
-  "name": "bicycle_type",
-  "scope": "costing option · bicycle",
-  "type": "string",
-  "default": "hybrid",
-  "enum": [
-    "road",
-    "hybrid",
-    "city",
-    "cross",
-    "mountain"
-  ],
-  "description": "The type of bicycle. Affects the cycling speed and surface factors.",
+  "id": "Request.dedupe",
+  "name": "dedupe",
+  "scope": "request option · /expansion",
+  "type": "boolean",
+  "default": false,
+  "description": "Emit each edge only once.",
   "badge": null,
   "notes": []
 }
