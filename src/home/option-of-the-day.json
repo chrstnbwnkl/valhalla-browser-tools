@@ -1,10 +1,12 @@
 {
-  "id": "Request.dedupe",
-  "name": "dedupe",
-  "scope": "request option · /expansion",
-  "type": "boolean",
-  "default": false,
-  "description": "Emit each edge only once.",
+  "id": "Transit.use_rail",
+  "name": "use_rail",
+  "scope": "costing option · multimodal, transit",
+  "type": "number",
+  "default": 0.6,
+  "minimum": 0,
+  "maximum": 1,
+  "description": "User's desire to use rail/subway/metro. Range of values from 0 (try to avoid rail) to 1 (strong preference for riding rail).",
   "badge": null,
   "notes": []
 }
